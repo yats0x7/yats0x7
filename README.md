@@ -91,7 +91,3 @@ A Chrome extension for the Newton School portal. It combines lecture and lab att
 </td>
 </tr>
 </table>
-
-## Say hi
-
-[yatharthkatta.tech](https://yatharthkatta.tech) · [X](https://x.com/KattaYatharth) · [LinkedIn](https://linkedin.com/in/yatharthkatta) · kattayatharth@gmail.com
