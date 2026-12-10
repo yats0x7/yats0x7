@@ -14,7 +14,7 @@ Above is the last year as a git graph, from my first merged PR to commit access 
 ## Stack
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,js,ts,nodejs,express,react,nextjs,tailwind,vite,postgres,supabase,fastapi,docker,git,jenkins&theme=dark&perline=15">
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Cjs%2Cts%2Cnodejs%2Cexpress%2Creact%2Cnextjs%2Ctailwind%2Cvite%2Cpostgres%2Csupabase%2Cfastapi%2Cdocker%2Cgit%2Cjenkins&theme=dark&perline=15">
   <img src="https://skillicons.dev/icons?i=py,js,ts,nodejs,express,react,nextjs,tailwind,vite,postgres,supabase,fastapi,docker,git,jenkins&theme=light&perline=15" width="100%" alt="Python, JavaScript, TypeScript, Node.js, Express, React, Next.js, Tailwind CSS, Vite, PostgreSQL, Supabase, FastAPI, Docker, Git, Jenkins">
 </picture>
 
