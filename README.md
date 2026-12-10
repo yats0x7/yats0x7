@@ -37,13 +37,60 @@ The full list updates itself daily on [my site](https://yatharthkatta.tech/#open
 
 ## Things I've built
 
-**[Dineo](https://dineo.co.in)** is a QR ordering system for restaurants. Customers scan, order and pay, and the kitchen sees the order the moment it lands. I built it alone, from the database schema to the deploy.
+<table>
+<tr>
+<td width="50%" valign="top">
 
-**[Office Hours](https://github.com/yats0x7/caffeine-code-ai-agent)** turns your notes into a one-on-one lesson on a video call. An AI teacher works through them on a board and you can raise your hand to interrupt. It won the EdTech track at the Caffeine Code hackathon.
+### [Dineo](https://dineo.co.in)
+**QR ordering for restaurants**
 
-**[Job Hunt](https://job-hunt-self.vercel.app)** tracks which of 4,000+ Y Combinator companies are hiring and where their real job board is. It refreshes every week.
+Customers scan, order and pay, and the kitchen sees the order the moment it lands. Two apps on one backend, a customer app and a chef portal. I built it alone, from the database schema to the deploy.
 
-**[nst-attendance](https://github.com/yats0x7/nst-attendance)** is a Chrome extension for the Newton School portal. It combines lecture and lab attendance for each subject, which is the number that decides your eligibility, and works out how many classes you can still miss before you drop under 75%, or how many you need to attend to get back above it.
+`Next.js` `Supabase` `PostgreSQL` `Razorpay`
+
+[dineo.co.in](https://dineo.co.in)
+
+</td>
+<td width="50%" valign="top">
+
+### [Office Hours](https://github.com/yats0x7/caffeine-code-ai-agent)
+**Won the EdTech track at Caffeine Code**
+
+Turns your notes into a one-on-one lesson on a video call. An AI teacher works through them on a board, and you can raise your hand to interrupt with a question.
+
+`Next.js` `TypeScript` `OpenAI Realtime` `Gemini`
+
+[Repository](https://github.com/yats0x7/caffeine-code-ai-agent)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [Job Hunt](https://job-hunt-self.vercel.app)
+**Every YC company that's hiring**
+
+Tracks which of 4,000+ Y Combinator companies are hiring, who founded them, and where their real job board is. A GitHub Action re-runs the scrape every week.
+
+`Python` `Playwright` `Next.js` `GitHub Actions`
+
+[Live dashboard](https://job-hunt-self.vercel.app) · [Repository](https://github.com/yats0x7/job-hunt)
+
+</td>
+<td width="50%" valign="top">
+
+### [nst-attendance](https://github.com/yats0x7/nst-attendance)
+**Attendance math for Newton School**
+
+A Chrome extension for the Newton School portal. It combines lecture and lab attendance for each subject and works out how many classes you can still miss before you drop under 75%, or how many you need to get back above it.
+
+`JavaScript` `Chrome extension`
+
+[Repository](https://github.com/yats0x7/nst-attendance)
+
+</td>
+</tr>
+</table>
 
 ## Say hi
 
