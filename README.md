@@ -31,8 +31,8 @@ Other places I've had pull requests merged:
 The full list updates itself daily on [my site](https://yatharthkatta.tech/#open-source).
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/streak-dark.svg">
-  <img src="assets/streak-light.svg" width="100%" alt="My contribution streak and the last year of contributions">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yats0x7/yats0x7/output/github-snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/yats0x7/yats0x7/output/github-snake.svg" width="100%" alt="A snake eating my GitHub contribution graph">
 </picture>
 
 ## Things I've built

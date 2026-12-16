@@ -3,8 +3,7 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "graph": "node scripts/git-graph.mjs",
-    "streak": "node scripts/streak.mjs"
+    "graph": "node scripts/git-graph.mjs"
   },
   "dependencies": {
     "harfbuzzjs": "0.4.15"
